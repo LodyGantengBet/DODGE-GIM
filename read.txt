@@ -1,0 +1,69 @@
+==============================================
+NAMA GIM  : Dodge Game
+
+DIBUAT    : Lody — XI RPL 1 — SMK Brantas
+
+# TAHUN     : 2025
+
+CARA MAIN :
+
+Buka file index.html menggunakan browser Chrome atau Firefox.
+
+Tidak perlu menginstal aplikasi tambahan.
+
+Hindari musuh yang jatuh dari atas layar dan bertahan selama mungkin untuk mendapatkan skor tertinggi.
+
+==============================================
+
+KONTROL :
+
+Arrow Keys / WASD = Bergerak
+
+SPACE = Mulai permainan
+
+P = Pause / Lanjutkan permainan
+
+R = Restart saat Game Over
+
+==============================================
+
+DESKRIPSI :
+
+Dodge Game adalah permainan sederhana berbasis HTML5 Canvas dan JavaScript. Pemain harus mengendalikan karakter untuk menghindari musuh yang jatuh dari atas layar. Semakin lama bertahan, skor dan level akan meningkat sehingga permainan menjadi lebih menantang. Gim ini dilengkapi efek screen shake, partikel, floating text, glow effect, dan sistem high score.
+
+==============================================
+
+FITUR :
+
+* Gerakan 4 arah (WASD / Arrow Keys)
+* Collision Detection (AABB)
+* Sistem Nyawa (Lives)
+* Sistem Skor dan High Score
+* Level System
+* Screen Shake
+* Partikel Collision
+* Floating Text
+* Glow Effect
+* Star Background
+* Pause dan Restart
+* Penyimpanan High Score menggunakan LocalStorage
+
+==============================================
+
+TEKNOLOGI :
+
+HTML5 Canvas
+
+JavaScript (Vanilla JS)
+
+Tidak menggunakan library eksternal
+
+==============================================
+
+Dikembangkan untuk Mata Pelajaran Pemrograman Gim
+
+SMK Brantas — XI RPL 1
+
+Pertemuan 1–3 (Final Project)
+
+==============================================
